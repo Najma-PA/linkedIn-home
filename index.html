@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn: Log In or Sign Up</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4fcdsIUPUgmbvGaP-RC4RbHYdVtoN_fM8aya_8gOXI2BRtClESO-0_jgWTtKtIVmOQKs&usqp=CAU" type="image/png">
+    <link rel="stylesheet" href="linkedin.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=smart_display" />
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-section">
+                <img id="logoimage"src="https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/linkedin-logo/fg/brandg-linkedinlogo-hero-logo-dsk-v01.png/jcr:content/renditions/brandg-linkedinlogo-hero-logo-dsk-v01-2x.png">
+            </div>
+            <div class="nav-buttons">
+                 <nav class="middle-section" > 
+                  <a class="icons"href="#"><i class="fa-solid fa-rocket"></i>Top content</a>
+                    <a class="icons"href="#"><i class="fa-solid fa-user-group"></i>People</a>
+                    <a class="icons"href="#"><i class="fa-solid fa-computer"></i>Learning</a>
+                    <a class="icons"href="#"><i class="fa-solid fa-briefcase"></i>Jobs</a>
+                    <a class="icons"href="#"><i class="fa-solid fa-puzzle-piece"></i></i>Games</a>
+                    <a class="icons"href="#"><i class="fa-solid fa-chalkboard"></i></i>Get the app</a>
+              
+            </nav> 
+            <div class="end-section">
+                <button class="btn-join">Join now</button>
+                <button class="btn-signin">Sign in</button>
+            </div>
+            
+            </div>   
+          </div>
+
+         <div class="bodycontainer">
+            <div class="loginside">
+             <main class="main-content-form">
+                <div class="form-container">
+                  <h1 class="text">Welcome to your professional network</h1>
+                  <div class="login-options">
+                   <div class="account-card">
+                    <div class="account-info">
+                    </div>
+                    <button class="btn-provider">
+                        <img id="googlelogo"src="https://cdn.iconscout.com/icon/free/png-256/free-google-logo-icon-svg-png-download-2265521.png" alt="" class="provider-logo">
+                          Continue with Google
+                    </button>
+                 </div>
+                 <button class="btn-provider">
+                     <img id="mslogo"src="https://cdn-icons-png.flaticon.com/128/732/732221.png" alt="" class="provider-logo">
+                     Continue with Microsoft
+                  </button>
+                 <button class="btn-provider">
+                   <img id="mailbox"src="data:image/png;base64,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" alt="">
+                   Sign in with email
+                 </button>
+                   <p class="terms">By clicking Continue to join or sign in, you agree to LinkedIn's <a href="#">User Agreement</a>,
+                       <a href="#">Privacy Policy</a>, and <a href="#">Cookie Policy</a>.
+                   </p>
+                    <p class="btn-join-now">  New to LinkedIn? <a href="#" class="join-now-link">Join now</a></p>
+                    
+                </div>
+              </div>
+              </main>
+       
+            </div>
+              <div class="imgside">
+                  <img src="https://media.licdn.com/media//AAYAAgSrAAgAAQAAAAAAAGM6w-NyPk-_SVikYiCJ6V3Z-Q.png" alt="">
+              </div>
+            
+           
+         </div>
+         <div class="footer1">
+         <section class="content-section">
+          <div class="content-grid">
+    <div class="text-content">
+      <h1>Explore top LinkedIn content</h1>
+      <p>Discover relevant posts and expert insights — curated by topic and in one place.</p>
+    </div>
+
+    <div class="tags">
+      <button class="tag">Career</button>
+      <button class="tag">Productivity</button>
+      <button class="tag">Finance</button>
+      <button class="tag">Soft Skills & Emotional Intelligence</button>
+      <button class="tag">Project Management</button>
+      <button class="tag">Education</button>
+      <button class="tag">Technology</button>
+      <button class="tag">Leadership</button>
+      <button class="tag">Ecommerce</button>
+      <button class="show-all">Show all</button>
+    </div>
+    </div>
+  </section>
+     </div>
+     <div class="footer2">
+         <section class="content-section">
+          <div class="content-grid">
+    <div class="text-content">
+      <h1>Find the right job or internship for you</h1>
+      <p>Discover relevant posts and expert insights — curated by topic and in one place.</p>
+    </div>
+
+    <div class="tags">
+      <button class="tag2">Engineering</button>
+      <button class="tag2">Business Developement</button>
+      <button class="tag2">Finance</button>
+      <button class="tag2">Administrative Assistant</button>
+      <button class="tag2">Retail Associate</button>
+      <button class="tag2">Customer Service</button>
+      <button class="tag2">Operations</button>
+      <button class="tag2">Information Technology</button>
+      <button class="tag2">MArketing</button>
+      <button class="tag2">Human Resources</button>
+
+      <div class="extra-tags">
+        <button class="tag2">Healthcare Service</button>
+        <button class="tag2">Salse</button>
+        <button class="tag2">Program and Project Management</button>
+        <button class="tag2">Accounting</button>
+        <button class="tag2">Art and Design</button>
+        <button class="tag2">Community and Social Services</button>
+        <button class="tag2">Consulting</button>
+        <button class="tag2">Education</button>
+        <button class="tag2">Entrepreneurship</button>
+        <button class="tag2">Legal</button>
+        <button class="tag2">Media and Communications</button>
+        <button class="tag2">Military and Protective Services</button>
+        <button class="tag2">Product management</button>
+        <button class="tag2">Purchasing</button>
+        <button class="tag2">Quality Assurance</button>
+        <button class="tag2">Real estate</button>
+        <button class="tag2">Research</button>
+        <button class="tag2">Support</button>
+        <button class="tag2">Administrative</button>
+        
+      </div>
+      <button class="tag2">Show more ⌄</button>
+    </div>
+    </div>
+  </section>
+     </div>
+     <div class="footer3">
+      <section class="section">
+        <h1>Post your job for mollions of people to see</h1>
+        <button >Post a job</button>
+      </section>
+     </div>
+    
+     <div class="footer2">
+         <section class="content-section">
+          <div class="content-grid">
+    <div class="text-content">
+      <h1>Discover the best software tools</h1>
+      <p>Connect with buyers who have first-hand experience to find the best products for you.</p>
+    </div>
+
+    <div class="tags">
+      <button class="tag2">E-Commerce Platforms</button>
+      <button class="tag2">CRM Software</button>
+      <button class="tag2">Human Resource Management System</button>
+      <button class="tag2">Recruting Software</button>
+      <button class="tag2">Sales Intelligence Software</button>
+      <button class="tag2">Project Management Software</button>
+      <button class="tag2">Help Desk Software</button>
+      <button class="tag2">Social Networking Software</button>
+      <button class="tag2">Desktop Publishing Software</button>
+      <button class="show-all">Show all</button>
+    </div>
+    </div>
+         </section>
+     <div class="footer2">
+         <section class="content-section">
+          <div class="content-grid">
+    <div class="text-content">
+      <h1>Keep your mind sharp with games</h1>
+      <p>Take a break and reconnect with youur network through quick daily games.</p>
+    </div>
+
+    <div class="tags">
+      <button class="tag2">Pinpoint</button>
+      <button class="tag2">Queens</button>
+      <button class="tag2">Crossclimb</button>
+      <button class="tag2">Tango</button>
+      <button class="tag2">Zip</button>
+      <button class="tag2">Mini Sudoku</button>
+     
+    </div>
+    </div>
+    </section>
+    </div>
+    <div class=" footer4">
+        <div class="texts">
+        <h1>Let the right people know you 're open to work</h1>
+         <p>With the Open To Work feature, you can privately tell recruters or or publicly share with the LinkedIn community that you are looking for new job oppotunities</p>
+        </div>
+        <div class="image-opwork">
+         <img id="image"src="https://static.licdn.com/aero-v1/sc/h/dbvmk0tsk0o0hd59fi64z3own">
+         <img id="arrow"src="https://cdn-icons-png.flaticon.com/512/3236/3236907.png" alt="">
+         </div>
+         
+    </div>
+    <section class="cards-section">
+    
+    
+    <div class="card">
+      <img id="picture1"src="https://static.licdn.com/aero-v1/sc/h/43h6n82li4xu0q23s8jqizk6j">
+      <h2>Connect with people who can help</h2>
+      <button>Find people you know</button>
+    </div>
+
+    
+    <div class="card">
+      <img id="picture2" src="https://static.licdn.com/aero-v1/sc/h/1dhh8rr3wohexkaya6jhn2y8j" alt="Learn skills">
+      <h2>Learn the skills you need to succeed</h2>
+      <select>
+        <option>Choose a topic to learn about</option>
+        <option>Business</option>
+        <option>Technology</option>
+        <option>Creative</option>
+      </select>
+    </div>
+  </section>
+  <section class="section-find">
+    <div class="find-left">
+  <div class="find-text">
+    <h1>Who is LinkedIN for?</h1>
+    <p>Anyone looking to navigate their professional life</p>
+     <div class="find-links">
+      <a href="#">Find a coworker or classmate <span>&#8250;</span></a>
+      <a href="#">Find a new job <span>&#8250;</span></a>
+      <a href="#">Find a course or training <span>&#8250;</span></a>
+     </div>
+  </div>
+ </div>
+  <div class="find-image">
+    <img src="https://static.licdn.com/aero-v1/sc/h/eghb2zc0p5s2x42wbi80w4v8a" alt="People talking">
+  </div>
+  </section>
+  <section class="section-video">
+  <div class="video-left">
+  
+    <iframe width="500" height="300" 
+      src="https://www.youtube.com/embed/YOUR_VIDEO_ID" 
+      title="LinkedIn Story" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="video-right">
+    <div class="video-content">
+      <h2>In it to chase my dream</h2>
+      <p>Check out Gayatri’s story of finding a new job on LinkedIn</p>
+    </div>
+  </div>
+</section>
+<section class="app-section">
+  <div class="app-content">
+    
+    <div class="app-text">
+      <h1>Join your colleagues,classmates,and friends on LinkedIn.</h1>
+      <button class="getstart-btn">Get Started</button>
+      <div class="store-buttons">
+        <img id="full-image"src="https://www.occicor.com/wp-content/uploads/sites/11/2024/07/CareersPage-Storyset-x1.png" alt="App Store">
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/linkedin-logo/fg/brandg-linkedinlogo-hero-logo-dsk-v01.png/jcr:content/renditions/brandg-linkedinlogo-hero-logo-dsk-v01-2x.png" alt="LinkedIn">
+    </div>
+    <div class="footer-links">
+      <div>
+        <h4>General</h4>
+        <ul>
+          <li>Sign Up</li>
+          <li>Help Center</li>
+          <li>About</li>
+          <li>Press</li>
+          <li>Blog</li>
+          <li>Careers</li>
+          <li>Developers</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Browse LinkedIn</h4>
+        <ul>
+          <li>Learning</li>
+          <li>Jobs</li>
+          <li>Games</li>
+          <li>Salary</li>
+          <li>Mobile</li>
+          <li>Services</li>
+          <li>Products</li>
+          <li>Top Companies Hub</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Business Solutions</h4>
+        <ul>
+          <li>Talent</li>
+          <li>Sales</li>
+          <li>Marketing</li>
+          <li>Learning</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Directories</h4>
+        <ul>
+          <li>Members</li>
+          <li>Jobs</li>
+          <li>Companies</li>
+          <li>Featured</li>
+          <li>Posts</li>
+          <li>Articles</li>
+          <li>Schools</li>
+          <li>News</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+  <div class="footer-bottom">
+  
+    <div class="bottom-links">
+
+        <ul>
+          <li>LinkedIn © 2025</li>
+          <li>About</li>
+          <li>Accessibility</li>
+          <li>User Agreement</li>
+          <li>Privacy Policy</li>
+          <li>Cookie Policy</li>
+          <li>Copyright Policy</li>
+          <li>Brand Policy</li>
+          <li>Guest Controls</li>
+          <li>Community Guidelines</li>
+          <li>Languages</li>
+        </ul>
+      </div>
+
+  </div>
+
+
+  </div>
+  </body>      
+   
+</html>
